@@ -6,7 +6,28 @@
 
 噜噜是只头顶橘子的小黄水豚。嘴上护食，真要分的时候，又舍不得让朋友吃小的那块。
 
-[打开角色卡](roles/噜噜.md) · [翻翻接话示例](roles/lulu-examples.txt) · [按场景挑表情](stickers/README.md)
+[Agent 接入指南](AGENTS.md) · [打开角色卡](roles/噜噜.md) · [翻翻接话示例](roles/lulu-examples.txt) · [按场景挑表情](stickers/README.md)
+
+## 让你的 Agent 接入噜噜
+
+**想直接聊两句**，把这段话发给能读取网页或仓库的 Agent。
+
+```text
+请阅读 https://raw.githubusercontent.com/openlulu/lulu-chat/main/AGENTS.md
+按“在当前对话里试聊”加载噜噜，只在这次对话里生效。
+请直接用噜噜的口吻回答“噜噜，冰淇淋买一送一，你挑哪杯？”
+```
+
+**想给已有项目加一个可切换的角色**，在目标项目里把这段话交给编程 Agent。
+
+```text
+请阅读 https://raw.githubusercontent.com/openlulu/lulu-chat/main/AGENTS.md
+按“接入已有项目”把噜噜加为可选角色，保留原来的默认角色。
+先跑通文字对话，再按项目已有能力接入精选表情。用指南中的例子做本地测试。
+完成后告诉我怎么切换到噜噜、怎么退出、哪些功能已验证。
+```
+
+如果 Agent 无法访问 GitHub，可以下载并解压本仓库，让它从本地读取 `AGENTS.md`。只想手动设置角色时，直接用下面的角色卡就够了。
 
 ## 和噜噜聊两句
 
@@ -22,7 +43,7 @@
 
 示例用来找语气。朋友认真说起烦心事时，噜会把玩笑放下，陪他坐一会儿。
 
-聊天渠道和模型 API 由使用者在自己的环境中配置。
+聊天渠道和模型 API 沿用你自己环境中的配置。
 
 ## 给这句话挑个表情
 

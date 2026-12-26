@@ -1,6 +1,7 @@
 # 仅收录逐项列出的角色资料
 /*
 !/.gitignore
+!/AGENTS.md
 !/README.md
 !/roles/
 /roles/*
