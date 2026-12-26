@@ -1,0 +1,12 @@
+# 仅收录逐项列出的角色资料
+/*
+!/.gitignore
+!/README.md
+!/roles/
+/roles/*
+!/roles/噜噜.md
+!/roles/lulu-examples.txt
+!/stickers/
+/stickers/*
+!/stickers/README.md
+!/stickers/curated.json
